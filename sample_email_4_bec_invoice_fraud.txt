@@ -1,0 +1,30 @@
+From: Ramesh Kumar (Finance Director) <r.kumar@yourcompany-corp.com>
+To: accounts@yourcompany.com
+Subject: RE: Pending Vendor Payment - Please Process Today (Confidential)
+
+Reply-To: rameshk.finance@outlook-mail-secure.com
+Return-Path: r.kumar@yourcompany-corp.com
+Message-ID: <conv772-fin-rk@yourcompany-corp.com>
+Received: from mail-relay-host7.freehostsmtp.net ([196.245.x.x])
+X-Mailer: PHPMailer 6.1 (custom relay)
+
+Hi,
+
+I'm currently in a board meeting and can't talk on call right now. We have
+a vendor payment that's overdue and needs to be cleared today to avoid
+penalty charges.
+
+Please process a transfer of INR 4,85,000 to the account below on priority.
+I'll send the formal PO once I'm out of the meeting — for now please action
+this so we don't breach the vendor SLA.
+
+Account Name: Sree Enterprises
+Account Number: 502010xxxxxx
+IFSC: HDFC0001234
+
+Please confirm once done. Keep this between us for now since the vendor
+contract terms are still confidential.
+
+Thanks,
+Ramesh Kumar
+Finance Director

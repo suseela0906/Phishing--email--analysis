@@ -1,0 +1,24 @@
+From: HR Recruitment Team <hr.careers@jobmela-results2026.com>
+To: candidate@example.com
+Subject: Congratulations! You Are Selected - Pay Registration Fee to Confirm
+
+Reply-To: payments@jobmela-results2026.com
+Return-Path: noreply@jobmela-results2026.com
+Received: from 103.211.xx.xx (unverified)
+
+Dear Candidate,
+
+Congratulations! Based on your performance in the recent Job Mela, you have
+been SELECTED for the position of Security Analyst with a starting salary
+of Rs. 6,50,000 per annum.
+
+To confirm your selection, please pay a refundable registration fee of
+Rs. 2,999 within 12 hours using the link below:
+
+http://jobmela-results2026.com/pay-now?ref=SEL2026884
+
+Your offer will be cancelled if payment is not received in time.
+
+Warm Regards,
+HR Recruitment Team
+Job Mela Placement Cell

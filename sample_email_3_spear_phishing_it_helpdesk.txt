@@ -1,0 +1,33 @@
+From: "IT Helpdesk - Krishna University" <itsupport@krishnauniversty-edu.com>
+To: s.vallepu@krishnauniversity.edu
+Subject: Action Required: Mailbox Storage Full - Verify to Avoid Service Interruption
+
+Reply-To: itsupport@krishnauniversty-edu.com
+Return-Path: bounce@krishnauniversty-edu.com
+Message-ID: <8827xj-helpdesk@krishnauniversty-edu.com>
+Received: from smtp-relay-09.mailrouteserv.net (10.18.4.221)
+    by mx2.krishnauniversity.edu with ESMTP id KX772A;
+    Tue, 16 Jun 2026 09:14:02 +0530
+X-Originating-IP: [41.203.66.18]
+
+Dear Faculty/Student,
+
+Your university mailbox has reached 98% of its storage limit. As per IT policy,
+mailboxes exceeding capacity will be temporarily disabled within 48 hours.
+
+To avoid interruption, please verify your mailbox using the secure portal below
+and reduce storage usage:
+
+https://mail-krishnauniversity-edu.account-verify.io/portal/auth?session=KU88231
+
+Note: You must use your existing university email and password to log in to
+the verification portal.
+
+If you do not take action, your account access (including LMS and exam portal)
+may be suspended.
+
+Thank you for your cooperation.
+
+IT Support Desk
+Krishna University
+This is a system-generated notification.

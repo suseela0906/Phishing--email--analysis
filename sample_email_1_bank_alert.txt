@@ -1,0 +1,21 @@
+From: HDFC Bank Security <security-alert@hdfc-secure-verify.com>
+To: customer@example.com
+Subject: URGENT: Your Account Will Be Suspended in 24 Hours!
+
+Reply-To: support@hdfc-verify-team.net
+Return-Path: bounce@hdfc-secure-verify.com
+Received: from mail.suspicious-host.ru (unknown [185.220.101.45])
+
+Dear Valued Customer,
+
+We have detected unusual activity on your HDFC Bank account. Your account
+will be SUSPENDED within 24 hours unless you verify your details immediately.
+
+Click here to verify your account:
+http://hdfc-bank-verify.secure-login-update.com/verify?id=8829
+
+Failure to verify will result in permanent account closure and loss of funds.
+
+Regards,
+HDFC Bank Security Team
+This is an automated message, please do not reply.
